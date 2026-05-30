@@ -1,0 +1,15 @@
+# Personal context — never commit
+context/
+scripts/
+session-notes.md
+*.env
+.env*
+log.md
+decisions.md
+
+# Projects (personal data)
+projects/
+
+# OS files
+.DS_Store
+*.DS_Store
